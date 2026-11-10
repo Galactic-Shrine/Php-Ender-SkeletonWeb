@@ -1,0 +1,15 @@
+{
+  "name": "ender/skeleton-web",
+  "description": "Starter web application for Ender with Odyssey TE.",
+  "type": "project",
+  "license": "BSD-3-Clause",
+  "require": {
+    "php": "^8.4",
+    "ender/webapp": "^0.1"
+  },
+  "autoload": {
+    "psr-4": {
+      "App\\": "src/"
+    }
+  }
+}
