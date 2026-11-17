@@ -1,0 +1,5 @@
+{% extends "base.odyssey" %}
+{% block content %}
+<section class="hero"><div class="eyebrow">GALACTIC-SHRINE / ENDER</div>
+<h1>{{ 'app.welcome' | trans }}</h1><p class="hero-lead">{{ 'app.description' | trans }}</p></section>
+{% endblock %}
