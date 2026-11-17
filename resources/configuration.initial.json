@@ -1,0 +1,41 @@
+{
+    "schema": 1,
+    "parameters": {
+        "framework": {
+            "name": "Nouvelle application Ender",
+            "locale": "fr",
+            "locales": [
+                "fr",
+                "en"
+            ]
+        },
+        "odyssey": {
+            "cache": false
+        }
+    },
+    "modules": [],
+    "services": {
+        "App\\Controller\\HomeController": {
+            "class": "App\\Controller\\HomeController",
+            "arguments": [
+                {
+                    "service": "GalacticShrine\\Ender\\WebAppBundle\\WebApplication"
+                },
+                {
+                    "service": "GalacticShrine\\Ender\\TextManager\\TextManager"
+                }
+            ]
+        }
+    },
+    "commands": [],
+    "routes": {
+        "home": {
+            "path": "/",
+            "controller": [
+                "App\\Controller\\HomeController",
+                "Index"
+            ]
+        }
+    },
+    "environments": []
+}
