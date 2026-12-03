@@ -6,7 +6,8 @@
     "require": {
         "php": "^8.4",
         "ender/application": "^0.1",
-        "ender/webapp": "^0.1"
+        "ender/webapp": "^0.1",
+        "ender/framework-bundle": "^0.1"
     },
     "autoload": {
         "psr-4": {

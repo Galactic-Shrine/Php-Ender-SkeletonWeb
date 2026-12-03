@@ -21,14 +21,7 @@
     "services": {
         "App\\Controller\\HomeController": {
             "class": "App\\Controller\\HomeController",
-            "arguments": [
-                {
-                    "service": "GalacticShrine\\Ender\\WebAppBundle\\WebApplication"
-                },
-                {
-                    "service": "GalacticShrine\\Ender\\TextManager\\TextManager"
-                }
-            ]
+            "arguments": []
         }
     },
     "commands": [],
