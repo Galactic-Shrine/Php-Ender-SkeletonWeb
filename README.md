@@ -18,7 +18,7 @@
   <!-- ALL-CONTRIBUTORS-BADGE:END -->
 </p>
 
-<p align="center">Ender Skeleton Web fournit la structure de départ d’une application Web Ender. Le squelette réunit un noyau minimal, la découverte des services et des contrôleurs, le routage par attributs et le rendu des vues avec Odyssey TE. Chaque application conserve sa propre configuration et ses données. <strong>Ce projet est en version alpha et n’est pas destiné à la production.</strong></p>
+<p align="center">Ender Skeleton Web fournit la structure de départ d’une application Web Ender. Le squelette réunit un noyau minimal, la déclaration des services, des contrôleurs et des routes dans la configuration et le rendu des vues avec Odyssey TE. Chaque application conserve sa propre configuration et ses données. <strong>Ce projet est en version alpha et n’est pas destiné à la production.</strong></p>
 
 <h2 align="center"><a name="contributeurs"></a>Contributeurs</h2>
 

@@ -18,7 +18,7 @@
   <!-- ALL-CONTRIBUTORS-BADGE:END -->
 </p>
 
-<p align="center">Ender Skeleton Web provides the starting structure for an Ender web application. It combines a minimal kernel, automatic discovery of services and controllers, attribute-based routing and view rendering with Odyssey TE. Each application keeps its own configuration and data. <strong>This project is in alpha and is not ready for production use.</strong></p>
+<p align="center">Ender Skeleton Web provides the starting structure for an Ender web application. It combines a minimal kernel, services, controllers and routes declared in configuration and view rendering with Odyssey TE. Each application keeps its own configuration and data. <strong>This project is in alpha and is not ready for production use.</strong></p>
 
 <h2 align="center"><a name="contributors"></a>Contributors</h2>
 
