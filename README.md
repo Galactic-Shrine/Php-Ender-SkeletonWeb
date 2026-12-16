@@ -1,59 +1,40 @@
-# Nouvelle application Ender — alpha.16
+<p align="center"><img src=".github/Images/EnderFramework.png" width="420" alt="Bannière Ender Framework, lettrage argenté et orbite violette" /></p>
 
-Application autonome ender/skeleton-web, profil web. **Configuration active dans json** : paramètres, modules, services, commandes et routes. Chaque projet garde ses dépendances, ses sources et ses données.
+<h1 align="center"><img src=".github/Images/Favicon.png" width="36" height="36" align="middle" alt="Emblème violet d’Ender Framework" /> Galactic Shrine Ender Skeleton Web</h1>
 
-## Démarrage
+<p align="center"><strong>Nom court</strong> Ender Skeleton Web<br />
+<strong>Acronyme</strong> G.S.E.S.W.<br />
+<strong>Langage</strong> PHP 8.4 minimum<br />
+<strong>Dépôt</strong> Php-Ender-SkeletonWeb<br />
+<strong>Paquet Composer</strong> ender/skeleton-web</p>
 
-Depuis ce dossier, installer les dépendances :
+<p align="center"><a href="README.en.md">English</a> | <strong>Français</strong></p>
 
-    composer install
+<p align="center">
+  <img src="https://img.shields.io/badge/Statut-Alpha-805500?style=flat-square" alt="Statut · Alpha" />
+  <a href="LICENSE.md"><img src="https://img.shields.io/badge/Licence-BSD--3--Clause-21604A?style=flat-square" alt="Licence · BSD-3-Clause" /></a>
+  <!-- ALL-CONTRIBUTORS-BADGE:START -->
+  <a href="#contributeurs"><img src="https://img.shields.io/badge/all_contributors-1-orange.svg?style=flat-square" alt="All Contributors" /></a>
+  <!-- ALL-CONTRIBUTORS-BADGE:END -->
+</p>
 
-Préparer les coordonnées minimales du stockage dans .env/.env.local ou dans le processus. Dans un nouvel export, initialiser explicitement :
+<p align="center">Ender Skeleton Web fournit la structure de départ d’une application Web Ender. Le squelette réunit un noyau minimal, la découverte des services et des contrôleurs, le routage par attributs et le rendu des vues avec Odyssey TE. Chaque application conserve sa propre configuration et ses données. <strong>Ce projet est en version alpha et n’est pas destiné à la production.</strong></p>
 
-    php bin/console config:init --file=resources/configuration.initial.json --execute
-    php bin/console config:status
-    php bin/console about
+<h2 align="center"><a name="contributeurs"></a>Contributeurs</h2>
 
-La copie de développement présente sur cette machine est déjà initialisée. config:init refuse d'écraser une configuration existante.
+<!-- ALL-CONTRIBUTORS-LIST:START -->
+<table align="center">
+  <tbody>
+    <tr>
+      <td align="center">
+        <a href="https://github.com/GsKizuna"><img src="https://avatars.githubusercontent.com/u/2974534?v=4&amp;s=80" width="80" alt=""/><br/><strong>GS Kizuna</strong></a><br/>
+        <a href="https://github.com/Galactic-Shrine/Php-Ender-SkeletonWeb/commits?author=GsKizuna" title="Code">💻 Code</a>
+      </td>
+    </tr>
+  </tbody>
+</table>
+<!-- ALL-CONTRIBUTORS-LIST:END -->
 
-Le fichier resources/configuration.initial.json sert uniquement au premier import. Il ne sera jamais relu au démarrage et peut être retiré après installation. Aucun fichier PHP du dossier config ne fournit de réglages au noyau.
+<h2 align="center">Licence</h2>
 
-## Modifier la configuration
-
-    php bin/console config:status
-    php bin/console config:export --file=var/configuration-edit.json
-
-Après édition du document, utiliser la révision affichée, par exemple :
-
-    php bin/console config:import --file=var/configuration-edit.json --expected-revision=1 --execute
-
-Une révision périmée est refusée. L'export est privé et peut contenir les paramètres de connexion applicatifs ; il refuse un fichier de destination existant.
-
-Les quatre backends MySQL, SQLite, JSON et YAML sont disponibles. Le backend SQL requiert ender/doctrine-dbal et son extension PDO ; YAML requiert ext-yaml. Pour changer de stockage, exporter le document, changer les coordonnées de démarrage puis l'initialiser dans la destination. La source reste conservée.
-
-## Serveur local
-
-    php bin/console assets:install
-    php -S 127.0.0.1:8080 -t public
-
-## Vérification et organisation
-
-    composer test
-
-tests/smoke.php utilise une configuration JSON temporaire et son propre autoload. Il ne modifie pas les réglages persistés de l'application.
-
-Les profils SQL ont aussi tests/database.php : configuration SQL isolée, migrations, ORM, GsId, rendu et descente. Pour MySQL, fournir ENDER_TEST_APP_DATABASE avec un schéma dédié ender_test_*.
-
-src contient le code ; les fabriques éventuelles sont dans src/Factory. public est la seule racine web. Les templates, traductions et assets restent des ressources. var/config et var/storage contiennent des données persistantes ; var/cache est régénérable.
-
-[Contrat complet de configuration](../Php-Ender-Documentation/APPLICATIONS.md) · [Validation alpha.16](../Php-Ender-Documentation/VALIDATION-ALPHA16.md).
-
-## Recettes et développement
-
-Le moteur ender/recipes est installé parmi les dépendances de développement. Utiliser recipes:list, recipes:plan, recipes:apply et recipes:remove ; voir [le guide](../Php-Ender-Documentation/RECIPES.md).
-
-DevTool est activé pour le développement local. Son interface et sa barre utilisent **OdysseyTE**. L'historique est accessible à /_devtool sur le serveur de cette application. [Fonctions et limites](../Php-Ender-Documentation/DEVTOOL.md).
-
-## Contrôleurs
-
-Cette application utilise AbstractController de FrameworkBundle. Render passe par OdysseyTE ; les services métier restent injectés par le constructeur. Les définitions correspondantes restent dans le stockage de configuration choisi.
+<p align="center"><a href="LICENSE.md">BSD-3-Clause</a> © 2026 ⋞Galactic-Shrine⋟</p>
