@@ -19,7 +19,7 @@ register_shutdown_function(static function () use ($ConfigurationDirectory): voi
     foreach (glob($ConfigurationDirectory . '/*') ?: [] as $File) { unlink($File); }
     rmdir($ConfigurationDirectory);
 });
-$Initial = json_decode(file_get_contents($Root . '/resources/configuration.initial.json'), true, flags: JSON_THROW_ON_ERROR);
+$Initial = json_decode(file_get_contents($Root . '/config/bootstrap/configuration.initial.json'), true, flags: JSON_THROW_ON_ERROR);
 if (($Initial['parameters']['doctrine']['connection'] ?? null) === '%bootstrap.connection%') {
     // Smoke only checks boot/commands for SQL profiles; database.php covers the selected SQL store and ORM.
     $Initial['parameters']['doctrine']['connection'] = ['driver' => 'pdo_sqlite', 'memory' => true];

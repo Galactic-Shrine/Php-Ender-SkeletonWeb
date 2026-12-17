@@ -412,7 +412,7 @@
     "scripts": {
         "test": "@php tests/smoke.php",
         "assets": "@php bin/console assets:install",
-        "config:init": "@php bin/console config:init --file=resources/configuration.initial.json --execute"
+        "config:init": "@php bin/console config:init --file=config/bootstrap/configuration.initial.json --execute"
     },
     "require-dev": {
         "ender/recipes": "^0.1",
